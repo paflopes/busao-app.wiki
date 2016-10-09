@@ -8,6 +8,7 @@ A stack de tecnologias utilizadas no _front-end_ são:
 
 E no _back-end_:
 
+- [Node js](https://nodejs.org/en/)
 - [CoffeeScript](http://coffeescript.org/)
 - [Express](http://expressjs.com/)
 - [Cheerio](https://cheerio.js.org/)
@@ -50,7 +51,31 @@ O _Redux_ é utilizado para gerenciar o estado da aplicação. Atualmente no pro
 A ideia aqui é simplificar o gerenciamento dos estados da aplicação, tendo apenas uma "fonte de verdade" na aplicação, um estado global. As views emitem ações (_actions_), com os parâmetros necessários, como um texto em um campo _TextInput_, os _reducers_ contém a lógica a ser executada; eles aplicam as transformações necessárias com os parâmetros recebidos e modificam o estado global (_store_). E automaticamente as views renderizam os dados modificados.
 
 
+### Node js
 
+É um interpretador Javascript para executar operações fora do navegador. Possui arquitetura não bloqueante, por isso tem um desempenho muito superior. Além de usar Javascript, que é uma linguagem bastante conhecida e de fácil programação.
+
+### CoffeeScript
+
+Essa linguagem também compila para Javascript e é utilizada no _back-end_. Novamente, qualquer linguagem que compila para Javascript poderia ser utilizada nessa situação, porém CoffeeScript foi escolhido pela clareza no código. A sintaxe é muito semelhante a de Python e isso também pesou na escolha.
+
+### Express
+
+Framework "não opinado" para servidores Node js. Ele possui uma api simples para gerenciar as requisições http. Simples como:
+
+```coffee
+app.get "/", (req, res) ->
+  res.send 'Hello World!'
+```
+
+### Cheerio
+
+Essa biblioteca é utilizada para extrair os dados das linhas do site da Ceturb, visto que não existe API pública disponível. Exemplo:
+
+```coffee
+$("##{select}").find('option').each (index, el) ->
+  actions.push($(el).text())
+```
 
 
 
