@@ -45,7 +45,9 @@ O _React Native_ por sua vez, utiliza dos mesmos princípios mencionados acima p
 
 O _Redux_ é utilizado para gerenciar o estado da aplicação. Atualmente no projeto ele está sendo utilizado para fazer a pesquisa nas linhas de ônibus e atualizar os dados nas telas.
 
+![](http://busao.surge.sh/redux.png)
 
+A ideia aqui é simplificar o gerenciamento dos estados da aplicação, tendo apenas uma "fonte de verdade" na aplicação, um estado global. As views emitem ações (_actions_), com os parâmetros necessários, como um texto em um campo _TextInput_, os _reducers_ contém a lógica a ser executada; eles aplicam as transformações necessárias com os parâmetros recebidos e modificam o estado global (_store_). E automaticamente as views renderizam os dados modificados.
 
 
 
