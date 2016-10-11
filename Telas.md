@@ -10,7 +10,7 @@ Ela é composta principalmente pelas classes:
 - SearchBox
 - LinhasList 
 
-![Principal](http://busao.surge.sh/main.png)
+![Principal](http://busao.surge.sh/principal.png)
 
 ## Itinerário
 
